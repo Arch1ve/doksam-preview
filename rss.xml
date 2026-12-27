@@ -1,2 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>ДокСам — превью</title><link>https://arch1ve.github.io/doksam-preview/</link><description>Превью</description></channel></rss>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ДокСам — инструменты и справочник для самозанятых</title>
+    <link>https://doksam.ru/</link>
+    <atom:link href="https://doksam.ru/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Бесплатные генераторы документов (счёт с QR по ГОСТ, акт, договор, расписка), калькулятор НПД и справочник для самозанятых в РФ.</description>
+    <language>ru-RU</language>
+    <lastBuildDate>Sat, 26 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Счёт на оплату онлайн — самозанятый, PDF и QR по ГОСТ</title>
+      <link>https://doksam.ru/schet/</link>
+      <guid isPermaLink="true">https://doksam.ru/schet/</guid>
+      <description>Сформируйте счёт на оплату без регистрации: реквизиты, сумма прописью, QR-код ST00012 по ГОСТ и скачивание PDF. Данные остаются в браузере.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Инструменты</category>
+    </item>
+    <item>
+      <title>Акт выполненных работ онлайн — самозанятый, PDF</title>
+      <link>https://doksam.ru/akt/</link>
+      <guid isPermaLink="true">https://doksam.ru/akt/</guid>
+      <description>Составьте акт выполненных работ или оказанных услуг: стороны, перечень, сумма прописью, подписи и PDF. Можно заполнить из последнего счёта.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Инструменты</category>
+    </item>
+    <item>
+      <title>Договор оказания услуг с самозанятым — шаблон PDF</title>
+      <link>https://doksam.ru/dogovor/</link>
+      <guid isPermaLink="true">https://doksam.ru/dogovor/</guid>
+      <description>Шаблон договора оказания услуг с самозанятым: стороны, предмет, сроки, оплата и пункт о чеке из «Мой налог». Скачайте PDF в браузере.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Инструменты</category>
+    </item>
+    <item>
+      <title>Расписка о получении денежных средств — PDF онлайн</title>
+      <link>https://doksam.ru/raspiska/</link>
+      <guid isPermaLink="true">https://doksam.ru/raspiska/</guid>
+      <description>Составьте расписку о получении денег: стороны, сумма прописью, назначение платежа, дата и город. Мгновенный PDF без регистрации.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Инструменты</category>
+    </item>
+    <item>
+      <title>Калькулятор налога самозанятого (НПД) 4% и 6% с вычетом — онлайн</title>
+      <link>https://doksam.ru/kalkulyator-npd/</link>
+      <guid isPermaLink="true">https://doksam.ru/kalkulyator-npd/</guid>
+      <description>Онлайн-калькулятор НПД: налог самозанятого 4% или 6%, налоговый вычет 10 000 ₽, сумма на руки и обратный расчёт — сколько выставить в счёте. Бесплатно, без регистрации.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Инструменты</category>
+    </item>
+    <item>
+      <title>Справочник самозанятого: образцы счёта, акта, договора и инструкции по НПД</title>
+      <link>https://doksam.ru/spravochnik/</link>
+      <guid isPermaLink="true">https://doksam.ru/spravochnik/</guid>
+      <description>Все бесплатные инструменты ДокСам, образцы счёта, акта и договора ГПХ для самозанятых (422-ФЗ), разбор налогов 4%/6%, вычета 10 000 ₽ и лимита 2,4 млн ₽.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Справочник</category>
+    </item>
+    <item>
+      <title>Образец счёта на оплату от самозанятого для ООО и ИП (2026) — скачать PDF</title>
+      <link>https://doksam.ru/obrazec-scheta-samozanyatogo/</link>
+      <guid isPermaLink="true">https://doksam.ru/obrazec-scheta-samozanyatogo/</guid>
+      <description>Актуальный образец счёта на оплату от самозанятого: обязательные реквизиты, пометка «Без НДС», QR-код по ГОСТ ST00012 и бесплатный онлайн-генератор PDF.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Образцы и гайды</category>
+    </item>
+    <item>
+      <title>Образец акта выполненных работ самозанятого для ООО и ИП — скачать PDF</title>
+      <link>https://doksam.ru/obrazec-akta-samozanyatogo/</link>
+      <guid isPermaLink="true">https://doksam.ru/obrazec-akta-samozanyatogo/</guid>
+      <description>Образец акта выполненных работ и оказанных услуг самозанятого: когда его просит бухгалтерия, правильные формулировки, связка с чеком «Мой налог» и бесплатный генератор PDF.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Образцы и гайды</category>
+    </item>
+    <item>
+      <title>Образец договора ГПХ с самозанятым (2026) — как избежать переквалификации</title>
+      <link>https://doksam.ru/obrazec-dogovora-samozanyatogo/</link>
+      <guid isPermaLink="true">https://doksam.ru/obrazec-dogovora-samozanyatogo/</guid>
+      <description>Образец договора оказания услуг с самозанятым (ГПХ): обязательные пункты про статус НПД и чек «Мой налог», список опасных формулировок и бесплатный генератор PDF.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Образцы и гайды</category>
+    </item>
+    <item>
+      <title>Как самозанятому выставить счёт ООО и ИП: пошаговая инструкция (2026)</title>
+      <link>https://doksam.ru/kak-vystavit-schet-ooo/</link>
+      <guid isPermaLink="true">https://doksam.ru/kak-vystavit-schet-ooo/</guid>
+      <description>Пошаговая инструкция, как самозанятому выставить счёт юридическому лицу (ООО) или ИП: реквизиты, ставка 6%, чек в «Мой налог» с ИНН заказчика и закрывающий акт.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Образцы и гайды</category>
+    </item>
+    <item>
+      <title>Лимит дохода самозанятого 2,4 млн ₽, налоги 4% и 6%, вычет 10 000 ₽ (2026)</title>
+      <link>https://doksam.ru/limit-dohoda-samozanyatogo/</link>
+      <guid isPermaLink="true">https://doksam.ru/limit-dohoda-samozanyatogo/</guid>
+      <description>Подробный разбор налогов самозанятого (НПД): ставки 4% и 6%, как работает налоговый вычет 10 000 ₽, годовой лимит 2,4 млн ₽ и что делать при его превышении.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Образцы и гайды</category>
+    </item>
+    <item>
+      <title>QR-код для оплаты по ГОСТ Р 56042-2014 (ST00012): формат строки и генератор</title>
+      <link>https://doksam.ru/qr-kod-dlya-oplaty-gost/</link>
+      <guid isPermaLink="true">https://doksam.ru/qr-kod-dlya-oplaty-gost/</guid>
+      <description>Как устроен платёжный QR-код по ГОСТ Р 56042-2014 (ST00012): обязательные поля, формат суммы в копейках, кодировка UTF-8 и бесплатный генератор счёта с QR в PDF.</description>
+      <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+      <category>Образцы и гайды</category>
+    </item>
+  </channel>
+</rss>
